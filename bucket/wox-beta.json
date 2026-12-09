@@ -1,5 +1,5 @@
 {
-    "version": "2.5.1-beta.1",
+    "version": "2.5.2-beta.1",
     "description": "A full-featured launcher, access programs and web contents as you type.",
     "homepage": "https://github.com/Wox-launcher/Wox",
     "license": "MIT",
@@ -9,8 +9,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Wox-launcher/Wox/releases/download/v2.5.1-beta.1/wox-windows-amd64.exe",
-            "hash": "179a02ebc11a5c018b0183c275ed8cbf12599f3dcecd0a3d1f760b544a91ae4f"
+            "url": "https://github.com/Wox-launcher/Wox/releases/download/v2.5.2-beta.1/wox-windows-amd64.exe",
+            "hash": "9d52cfca8553199d64d87a22cb5f803552cb54d4e4a9bce2189cfd9744cde2cb"
         }
     },
     "installer": {
