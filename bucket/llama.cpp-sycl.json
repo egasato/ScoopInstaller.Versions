@@ -1,12 +1,12 @@
 {
-    "version": "b13083",
+    "version": "b13098",
     "description": "Inference of LLaMA model in pure C/C++ (SYCL version)",
     "homepage": "https://github.com/ggml-org/llama.cpp",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/ggml-org/llama.cpp/releases/download/b13083/llama-b13083-bin-win-sycl-x64.zip",
-            "hash": "6f0996c3e52dfea8cbe3f6ae9772f8335f022488475eaed940af75334659ba50"
+            "url": "https://github.com/ggml-org/llama.cpp/releases/download/b13098/llama-b13098-bin-win-sycl-x64.zip",
+            "hash": "9b2b36707be412e92c3f1ced5ead61482497d701f7fc186a858e167305c9555b"
         }
     },
     "bin": [
