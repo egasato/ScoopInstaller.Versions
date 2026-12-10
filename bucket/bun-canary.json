@@ -1,5 +1,5 @@
 {
-    "version": "1.4.6-canary.1+3dd184c41",
+    "version": "1.5.0-canary.1+544905170",
     "description": "Incredibly fast JavaScript runtime, bundler, transpiler and package manager - all in one.",
     "homepage": "https://bun.sh/",
     "license": "MIT",
@@ -13,13 +13,13 @@
                 "https://github.com/oven-sh/bun/releases/download/canary/bun-windows-x64-baseline.zip"
             ],
             "hash": [
-                "dd7763a471a2f51adb29a16b4fcfd132d6159397d855a302c7e18055cf97c230",
-                "7760fcb7dcbb70beca43a500a7db04bc42be27e85b258c0cdb9aef5d89a576e0"
+                "3be15d92288adf0e6a031897dcb2569ece2c846b322abd720209a60eddc95249",
+                "e0ce1e919b596ba54741aee4eb1895144bc40608ecb552f378764ebe746554e8"
             ]
         },
         "arm64": {
             "url": "https://github.com/oven-sh/bun/releases/download/canary/bun-windows-aarch64.zip",
-            "hash": "7080362aeefef7c9efb2a354a7d5b85860517abece26c172b9a88f390694f5b8"
+            "hash": "5bdb852e077affd278159b2ca6a7e486d50de7a1aa2afe24a2256d53738734ac"
         }
     },
     "pre_install": [
