@@ -1,12 +1,12 @@
 {
-    "version": "20261210203513-638526fdf",
+    "version": "20261212143543-c079ad446",
     "description": "Snapshot releases of the video transcoder with extensive support for multiple formats. (CLI version)",
     "homepage": "https://handbrake.fr",
     "license": "GPL-2.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/HandBrake/HandBrake-snapshots/releases/download/win/HandBrakeCLI-20261210203513-638526fdf-master-win-x86_64.zip",
-            "hash": "67929fc74415f2d7a9856f2eccf4c9ec247b4b4324307359edde5226b1e7876a"
+            "url": "https://github.com/HandBrake/HandBrake-snapshots/releases/download/win/HandBrakeCLI-20261212143543-c079ad446-master-win-x86_64.zip",
+            "hash": "81caa01800d16898cc118faec7805d724d4e82d7764f805b06a27370a0a964dd"
         }
     },
     "bin": "HandBrakeCLI.exe",
