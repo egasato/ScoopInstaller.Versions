@@ -1,12 +1,12 @@
 {
-    "version": "5536",
+    "version": "5548",
     "description": "Konsole is a terminal to run a command shell. It provides a command line interface for directly controlling your computer.",
     "homepage": "https://apps.kde.org/konsole/",
     "license": "GPL-2.0+",
     "architecture": {
         "64bit": {
-            "url": "https://cdn.kde.org/ci-builds/utilities/konsole/master/windows/konsole-master-5536-windows-cl-msvc2022-x86_64.7z",
-            "hash": "b9ba3c8f805b51db62f0221f95775afa2819cb22e589c70775d77c9e17b3d087"
+            "url": "https://cdn.kde.org/ci-builds/utilities/konsole/master/windows/konsole-master-5548-windows-cl-msvc2026-x86_64.7z",
+            "hash": "b2a98ae82bd4e6140c1c25d8be3d81ed5c6f60c659ead197618df87cc5be0942"
         }
     },
     "bin": "bin\\konsole.exe",
