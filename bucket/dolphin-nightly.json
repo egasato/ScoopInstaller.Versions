@@ -1,12 +1,12 @@
 {
-    "version": "9303",
+    "version": "9316",
     "homepage": "https://apps.kde.org/dolphin/",
     "description": "A file manager developed by KDE that lets you navigate and browse the contents of your hard drives, USB sticks, SD cards, and more.",
     "license": "GPL-2.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://cdn.kde.org/ci-builds/system/dolphin/master/windows/dolphin-master-9303-windows-cl-msvc2026-x86_64.7z",
-            "hash": "b05148adf4f3edbc96e1f5c71b1a5d1a981aa2a4d9d2af9ee11c1f2707ebd99a"
+            "url": "https://cdn.kde.org/ci-builds/system/dolphin/master/windows/dolphin-master-9316-windows-cl-msvc2026-x86_64.7z",
+            "hash": "ef2a48bb438ca45c09374366deaad2ddd3c4ef09485064a07c249d04c5940106"
         }
     },
     "bin": "bin\\dolphin.exe",
