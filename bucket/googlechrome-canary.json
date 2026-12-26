@@ -1,5 +1,5 @@
 {
-    "version": "162.0.8239.0",
+    "version": "162.0.8239.1",
     "description": "Fast, secure, and free web browser, built for the modern web.",
     "homepage": "https://www.google.com/chrome/canary",
     "license": {
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://dl.google.com/release2/chrome/bpr2mtf2e5dxxp6ivrnew6drdm_162.0.8239.0/162.0.8239.0_chrome_installer_uncompressed.exe#/dl.7z",
-            "hash": "bbc968fcdd0463a454194b1fe773a1be35835eb596ebd94b51811f3c536d07d2"
+            "url": "https://dl.google.com/release2/chrome/accvwie2jmug5givv4jcjdsc6hlq_162.0.8239.1/162.0.8239.1_chrome_installer_uncompressed.exe#/dl.7z",
+            "hash": "ff1aa02d9dc511fb3b41ddcd666584b6483f7cdc689d533d1dc4380c81bd6abf"
         },
         "32bit": {
             "url": "https://dl.google.com/release2/chrome/dvwj7muqshiq3l5stkzz5sfzka_162.0.8239.0/162.0.8239.0_chrome_installer_uncompressed.exe#/dl.7z",
