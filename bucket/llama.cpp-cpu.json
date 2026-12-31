@@ -1,16 +1,16 @@
 {
-    "version": "b13842",
+    "version": "b13850",
     "description": "Inference of LLaMA model in pure C/C++ (CPU version)",
     "homepage": "https://github.com/ggml-org/llama.cpp",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/ggml-org/llama.cpp/releases/download/b13842/llama-b13842-bin-win-cpu-x64.zip",
-            "hash": "a6c9d4ab72451987e386e99ea1c44e8770eff8ae1593cbfd57e2b52ec0691a01"
+            "url": "https://github.com/ggml-org/llama.cpp/releases/download/b13850/llama-b13850-bin-win-cpu-x64.zip",
+            "hash": "7e726229af21718fe16856011a298da695005ad8fabb89fcbf8413726a1b0f85"
         },
         "arm64": {
-            "url": "https://github.com/ggml-org/llama.cpp/releases/download/b13842/llama-b13842-bin-win-cpu-arm64.zip",
-            "hash": "58402f7eb2f2d41374ec484c44fc3639dd8ff459cd7545ee18432ba3fd997660"
+            "url": "https://github.com/ggml-org/llama.cpp/releases/download/b13850/llama-b13850-bin-win-cpu-arm64.zip",
+            "hash": "323b161436f8641da59ee4a4646b46ab2207583336ea87f551b2936964b58f1c"
         }
     },
     "bin": [
